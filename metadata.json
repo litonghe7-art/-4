@@ -1,0 +1,5 @@
+{
+  "name": "AI Director Storyboard V2.1",
+  "description": "A cinematic screenplay decomposition tool that transforms scripts into ultra-slow motion, 6-grid storyboard prompts with visual and audio details using Gemini 3 Pro.",
+  "requestFramePermissions": []
+}
